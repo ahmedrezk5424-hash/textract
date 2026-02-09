@@ -1,0 +1,17 @@
+{
+    "files.exclude": {
+        "": true,
+        "R": true,
+        "Re": true
+    },
+    "search.exclude": {
+        "R": true
+    },
+    "editor.formatOnPaste": true,
+    "editor.defaultFormatter": "vscode.markdown-language-features",
+    "editor.formatOnSaveMode": "modificationsIfAvailable",
+    "workbench.tree.expandMode": "doubleClick",
+    "workbench.view.showQuietly": {
+        "workbench.panel.output": true
+    }
+}
